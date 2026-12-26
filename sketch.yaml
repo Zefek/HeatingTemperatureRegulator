@@ -6,7 +6,7 @@ profiles:
     libraries:
       - Ds1302 (1.1.0)
       - LiquidCrystal_I2C (2.0.0)
-      - DallasTemperature (4.0.6)
+      - DallasTemperature (4.1.0)
       - OneWire (2.3.8)
       - dir: MQTTESP8266
       - dir: TX07K-TXC
