@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   build:
-    uses: Zefek/GithubActions/.github/workflows/arduino-build-deploy.yml@c1f224d631f3986512d101d3bba268f26d8a5aa3
+    uses: Zefek/GithubActions/.github/workflows/arduino-build-deploy.yml@4cdb1b7ffa6e107e82e440c1a1a419a6c09287c4
     with:
       environment: ${{ inputs.environment }}
       serial_port: ${{ inputs.serial_port }}
